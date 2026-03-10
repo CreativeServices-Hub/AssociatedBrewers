@@ -175,7 +175,7 @@ if (reversed == null) { reversed = false; }
 
 	// Layer_1
 	this.instance_3 = new lib.fdic();
-	this.instance_3.setTransform(412,57,0.1228,0.1228);
+	this.instance_3.setTransform(665,77,0.0956,0.0956);
 
 	this.instance_4 = new lib.Bitmap12();
 	this.instance_4.setTransform(521,21,0.2986,0.2986);

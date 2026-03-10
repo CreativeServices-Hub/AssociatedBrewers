@@ -280,7 +280,7 @@ if (reversed == null) { reversed = false; }
 
 	// Layer_1
 	this.instance_6 = new lib.Bitmap12();
-	this.instance_6.setTransform(37,170,0.354,0.354);
+	this.instance_6.setTransform(38,152,0.4594,0.4594);
 
 	this.instance_7 = new lib.Bitmap8copy();
 	this.instance_7.setTransform(-661,-6,0.4298,0.4297);

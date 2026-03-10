@@ -119,14 +119,14 @@ if (reversed == null) { reversed = false; }
 
 	// Layer_5
 	this.instance = new lib.Bitmap15();
-	this.instance.setTransform(-55.8,-56.7,0.5104,0.5104,-14.9984);
+	this.instance.setTransform(-94.8,-56.7,0.5104,0.5104,-14.9984);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(-55.8,-89,163.6,192.1);
+p.nominalBounds = new cjs.Rectangle(-94.8,-89,163.6,192.1);
 
 
 (lib.Symbol5 = function(mode,startPosition,loop,reversed) {
@@ -142,14 +142,14 @@ if (reversed == null) { reversed = false; }
 
 	// Layer_4
 	this.instance = new lib.Bitmap14();
-	this.instance.setTransform(-119,-77,0.4772,0.4772);
+	this.instance.setTransform(-94,-77,0.4772,0.4772);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(-119,-77,144.6,162.3);
+p.nominalBounds = new cjs.Rectangle(-94,-77,144.6,162.3);
 
 
 (lib.Symbol4 = function(mode,startPosition,loop,reversed) {
@@ -280,7 +280,7 @@ if (reversed == null) { reversed = false; }
 
 	// Layer_1
 	this.instance_6 = new lib.Bitmap12();
-	this.instance_6.setTransform(51,292,0.5918,0.5918);
+	this.instance_6.setTransform(51,245,0.8605,0.8605);
 
 	this.instance_7 = new lib.Bitmap8copy();
 	this.instance_7.setTransform(-1064,-8,0.7186,0.7186);

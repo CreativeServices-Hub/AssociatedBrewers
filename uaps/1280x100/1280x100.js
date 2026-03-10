@@ -3,7 +3,7 @@
 var p; // shortcut to reference prototypes
 var lib={};var ss={};var img={};
 lib.ssMetadata = [
-		{name:"1280x100_atlas_P_1", frames: [[0,599,625,175],[1044,599,346,77],[0,0,4824,597],[0,1052,1177,200],[4826,0,672,1050],[627,599,415,111]]}
+		{name:"1280x100_atlas_P_1", frames: [[0,599,625,175],[627,599,303,340],[932,599,245,324],[0,889,346,77],[0,0,4824,597],[0,1052,1177,200],[4826,0,672,1050],[0,776,415,111]]}
 ];
 
 
@@ -34,39 +34,99 @@ lib.ssMetadata = [
 
 
 
-(lib.Bitmap19 = function() {
+(lib.Bitmap14 = function() {
 	this.initialize(ss["1280x100_atlas_P_1"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.Bitmap8copy = function() {
+(lib.Bitmap15 = function() {
 	this.initialize(ss["1280x100_atlas_P_1"]);
 	this.gotoAndStop(2);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.Bitmap9 = function() {
+(lib.Bitmap19 = function() {
 	this.initialize(ss["1280x100_atlas_P_1"]);
 	this.gotoAndStop(3);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.brewerscard = function() {
+(lib.Bitmap8copy = function() {
 	this.initialize(ss["1280x100_atlas_P_1"]);
 	this.gotoAndStop(4);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.fdic = function() {
+(lib.Bitmap9 = function() {
 	this.initialize(ss["1280x100_atlas_P_1"]);
 	this.gotoAndStop(5);
 }).prototype = p = new cjs.Sprite();
 
+
+
+(lib.brewerscard = function() {
+	this.initialize(ss["1280x100_atlas_P_1"]);
+	this.gotoAndStop(6);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.fdic = function() {
+	this.initialize(ss["1280x100_atlas_P_1"]);
+	this.gotoAndStop(7);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Symbol6 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+
+	// Layer_5
+	this.instance = new lib.Bitmap15();
+	this.instance.setTransform(-258.35,-181.25,0.2357,0.2357,-14.9955);
+
+	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
+
+	this._renderFirstFrame();
+
+}).prototype = p = new cjs.MovieClip();
+p.nominalBounds = new cjs.Rectangle(-258.3,-196.2,75.5,88.69999999999999);
+
+
+(lib.Symbol5 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+
+	// Layer_4
+	this.instance = new lib.Bitmap14();
+	this.instance.setTransform(-477,-194,0.235,0.235);
+
+	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
+
+	this._renderFirstFrame();
+
+}).prototype = p = new cjs.MovieClip();
+p.nominalBounds = new cjs.Rectangle(-477,-194,71.19999999999999,79.9);
 
 
 (lib.Symbol4 = function(mode,startPosition,loop,reversed) {
@@ -82,14 +142,14 @@ if (reversed == null) { reversed = false; }
 
 	// Layer_2
 	this.instance = new lib.Bitmap19();
-	this.instance.setTransform(2722,-194,1.2914,1.2914);
+	this.instance.setTransform(2992,-190,1.2914,1.2914);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(2722,-194,446.9000000000001,99.5);
+p.nominalBounds = new cjs.Rectangle(2992,-190,446.9000000000001,99.5);
 
 
 (lib.Symbol3 = function(mode,startPosition,loop,reversed) {
@@ -105,14 +165,14 @@ if (reversed == null) { reversed = false; }
 
 	// Layer_6
 	this.instance = new lib.brewerscard();
-	this.instance.setTransform(1196,-198,0.3017,0.3017);
+	this.instance.setTransform(1076,-198,0.3017,0.3017);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(1196,-198,202.70000000000005,316.8);
+p.nominalBounds = new cjs.Rectangle(1076,-198,202.70000000000005,316.8);
 
 
 (lib.Symbol2 = function(mode,startPosition,loop,reversed) {
@@ -150,45 +210,61 @@ if (reversed == null) { reversed = false; }
 	props.reversed = reversed;
 	cjs.MovieClip.apply(this,[props]);
 
-	// Symbol_3
-	this.instance = new lib.Symbol3("synched",0);
-	this.instance.setTransform(677.8,51.2,0.1012,0.1012,0,0,0,1297.2,-40.1);
+	// Symbol_5
+	this.instance = new lib.Symbol5("synched",0);
+	this.instance.setTransform(2164.8,124.45,0.4344,0.4344,0,0,0,3015,12.1);
 	this.instance.alpha = 0;
+	this.instance._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance).to({regY:-39.7,scaleX:0.3338,scaleY:0.3338,x:674.85,y:49.9,alpha:1},19,cjs.Ease.backOut).wait(219));
+	this.timeline.addTween(cjs.Tween.get(this.instance).wait(9).to({_off:false},0).to({scaleX:1,scaleY:1,x:4163.6,y:219.3,alpha:1},13,cjs.Ease.backOut).wait(216));
 
-	// Symbol_2
-	this.instance_1 = new lib.Symbol2("synched",0);
-	this.instance_1.setTransform(209.55,45.65,0.2392,0.2392,0,0,0,0.2,0.2);
+	// Symbol_6
+	this.instance_1 = new lib.Symbol6("synched",0);
+	this.instance_1.setTransform(661.2,53.55,0.6265,0.6265,0,0,0,-225.8,-151.8);
 	this.instance_1.alpha = 0;
 	this.instance_1._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_1).wait(32).to({_off:false},0).to({x:96.2,alpha:1},18,cjs.Ease.get(1)).wait(188));
+	this.timeline.addTween(cjs.Tween.get(this.instance_1).wait(5).to({_off:false},0).to({regX:-220.6,scaleX:1,scaleY:1,x:559.75,y:51.6,alpha:1},13,cjs.Ease.backOut).wait(220));
+
+	// Symbol_3
+	this.instance_2 = new lib.Symbol3("synched",0);
+	this.instance_2.setTransform(630.9,51.2,0.1012,0.1012,0,0,0,1186.5,-40.1);
+	this.instance_2.alpha = 0;
+
+	this.timeline.addTween(cjs.Tween.get(this.instance_2).to({regX:1177.2,regY:-39.7,scaleX:0.3338,scaleY:0.3338,x:634.8,y:49.9,alpha:1},19,cjs.Ease.backOut).wait(219));
+
+	// Symbol_2
+	this.instance_3 = new lib.Symbol2("synched",0);
+	this.instance_3.setTransform(209.55,45.65,0.2392,0.2392,0,0,0,0.2,0.2);
+	this.instance_3.alpha = 0;
+	this.instance_3._off = true;
+
+	this.timeline.addTween(cjs.Tween.get(this.instance_3).wait(32).to({_off:false},0).to({x:96.2,alpha:1},18,cjs.Ease.get(1)).wait(188));
 
 	// Symbol_4
-	this.instance_2 = new lib.Symbol4("synched",0);
-	this.instance_2.setTransform(758.4,51.1,0.1633,0.1633,0,0,0,2945.5,-144.2);
-	this.instance_2.alpha = 0;
-	this.instance_2._off = true;
+	this.instance_4 = new lib.Symbol4("synched",0);
+	this.instance_4.setTransform(758.4,51.1,0.1633,0.1633,0,0,0,2945.5,-144.2);
+	this.instance_4.alpha = 0;
+	this.instance_4._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_2).wait(68).to({_off:false},0).to({regX:2945.6,scaleX:0.2392,scaleY:0.2392,x:783.1,y:50.15,alpha:1},13,cjs.Ease.get(1)).wait(157));
+	this.timeline.addTween(cjs.Tween.get(this.instance_4).wait(68).to({_off:false},0).to({regX:2945.6,scaleX:0.2392,scaleY:0.2392,x:783.1,y:50.15,alpha:1},13,cjs.Ease.get(1)).wait(157));
 
 	// Layer_1
-	this.instance_3 = new lib.fdic();
-	this.instance_3.setTransform(728,65,0.1398,0.1398);
+	this.instance_5 = new lib.fdic();
+	this.instance_5.setTransform(1226,84,0.1166,0.1167);
 
-	this.instance_4 = new lib.Bitmap12();
-	this.instance_4.setTransform(968,15,0.4263,0.4263);
+	this.instance_6 = new lib.Bitmap12();
+	this.instance_6.setTransform(957,15,0.4263,0.4263);
 
-	this.instance_5 = new lib.Bitmap8copy();
-	this.instance_5.setTransform(-222,-51,0.3249,0.3249);
+	this.instance_7 = new lib.Bitmap8copy();
+	this.instance_7.setTransform(-287,-51,0.3249,0.3249);
 
-	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_5},{t:this.instance_4},{t:this.instance_3}]}).wait(238));
+	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_7},{t:this.instance_6},{t:this.instance_5}]}).wait(238));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new lib.AnMovieClip();
-p.nominalBounds = new cjs.Rectangle(418,-1,927.4000000000001,144);
+p.nominalBounds = new cjs.Rectangle(353,-1,927.4000000000001,144);
 // library properties:
 lib.properties = {
 	id: '104CD61A72C84495BE0FEBC73E0F50CA',
